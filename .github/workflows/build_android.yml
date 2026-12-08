@@ -43,7 +43,7 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: |
-          flutter build apk --release --no-lint \
+          flutter build apk --release \
             --dart-define=ADMOB_BANNER_ID="$ADMOB_BANNER_ID" \
             --dart-define=ADMOB_INTERSTITIAL_ID="$ADMOB_INTERSTITIAL_ID" \
             --dart-define=ADMOB_REWARDED_ID="$ADMOB_REWARDED_ID"
@@ -55,7 +55,7 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: |
-          flutter build appbundle --release --no-lint \
+          flutter build appbundle --release \
             --dart-define=ADMOB_BANNER_ID="$ADMOB_BANNER_ID" \
             --dart-define=ADMOB_INTERSTITIAL_ID="$ADMOB_INTERSTITIAL_ID" \
             --dart-define=ADMOB_REWARDED_ID="$ADMOB_REWARDED_ID"
