@@ -1,0 +1,11 @@
+{
+  "app_name": "EMI Rescue India",
+  "package_id": "com.emirescue.india.planner",
+  "version_name": "1.0.0",
+  "version_code": 1,
+  "admob_app_id": "ca-app-pub-3940256099942544~3347511713",
+  "admob_banner_id": "ca-app-pub-3940256099942544/6300978111",
+  "admob_interstitial_id": "ca-app-pub-3940256099942544/1033173712",
+  "admob_rewarded_id": "ca-app-pub-3940256099942544/5224354917",
+  "note": "Right now these are Google Official TEST Ad IDs. Replace with your real AdMob IDs right before publishing to Google Play Store."
+}
